@@ -1,0 +1,2 @@
+# jticketing_joomla6_code
+jticketing_joomla6_code
